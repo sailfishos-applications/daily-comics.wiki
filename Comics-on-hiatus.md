@@ -1,3 +1,3 @@
-To be regularly checked, if they become active, again:
+#### To be regularly checked, if they become active again
 - "The GaMERcaT" by Samantha Whitten (Celesse), see [PR #83](https://github.com/sailfishos-applications/daily-comics/pull/83) and [`thegamercat.com`](https://thegamercat.com/).
-- "Extra Fabulous Comics" by Zack M. Stafford (ZMS), see [PR #81](https://github.com/sailfishos-applications/daily-comics/pull/81/files) and [`extrafabulouscomics.com`](https://extrafabulouscomics.com/)
+- "Extra Fabulous Comics" by Zack M. Stafford (ZMS), see [PR #81](https://github.com/sailfishos-applications/daily-comics/pull/81/files) and [`extrafabulouscomics.com`](https://extrafabulouscomics.com/).
