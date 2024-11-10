@@ -26,4 +26,4 @@ Notes:
 ### Sorted primarily by B, secondarily by G, thirdly by R values
 `grep -R '"color":' plugins/ | tr -d '",:' | tr -s ' ' | cut -f 1,3 -d ' ' | column -tO 2,1 -o ' ' | sed -e 's# .\+/\([[:alnum:]]\+\)/info.json$# \1#' -e 's/^\(..\)\(..\)\(..\) /\3\2\1 /' | sort | tee outfile_bgr.txt | cut -f 1 -d ' ' | sed -e p -e p -e p -e p -e p -e p -e p | tr -d '\n' | xxd -r -ps | rawtoppm -bgr 8 $(wc -l outfile_bgr.txt) > outimage_bgr.ppm`
 
-Other RGB-permutations can be constructed accordingly.
+**Other RGB-permutations can be constructed accordingly.**
