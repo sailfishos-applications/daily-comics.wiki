@@ -1,5 +1,7 @@
 # Ideas to identify similar background colours of comics
 
+This collection of one-line shell-scripts aims at ultimately replacing [`hooks/pre-commit`](https://github.com/sailfishos-applications/daily-comics/blob/devel/git/hooks/pre-commit) with something better.
+
 ## Output web-RGB colours
 `grep -R '"color":' plugins/ | tr -d '",:' | tr -s ' ' | cut -f 1,3 -d ' ' | column -tO 2,1 -o ' ' | sed 's# .\+/\([[:alnum:]]\+\)/info.json$# \1#' | sort`
 
